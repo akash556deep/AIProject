@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-paper text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid #2447F5; outline-offset: 3px; }
+
+@keyframes sweep { 0% { transform: translateY(0); } 100% { transform: translateY(100%); } }
+.sweep { animation: sweep 2.2s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .sweep { animation: none; } }
